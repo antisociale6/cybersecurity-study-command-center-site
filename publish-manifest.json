@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "source_build_id": "a5be94b2f8d52dc1e9c37c4c705ff68db873b14df8dde76b251ee46cffcf4c21",
-  "site_hash": "6e5fa580bcb930895324e271af776cdf320630e7e97b29c4756d8dea0b8ee4dc",
+  "source_build_id": "6c8c79e9c75b2e5e003c717ca6f1d03bbe0f43d52a7c677905b59e5fb4b1523b",
+  "site_hash": "ab198216c221c43230109ffdb78a1b211b7a739a9e5e234dda46018d1bac0ea6",
   "publication_plan": {
     "schema_version": 1,
     "stage": "traffic",
-    "window_key": "2026-12-12",
+    "window_key": "2026-12-15",
     "variant_id": "traffic-free-first-v1",
-    "featured_article_sequence": 10,
+    "featured_article_sequence": 11,
     "catalog_sha256": "1a87005b33e180f9aa5268ba23033a9604b875ebb1a9ab9133f09f390dd7d87c"
   },
   "checkout_url": "https://corcoran7.gumroad.com/l/vmyfq",
@@ -118,7 +118,7 @@
     },
     {
       "path": "build-manifest.json",
-      "sha256": "2fa3b527472c2e81d009c9939d2f6a5129c7fc01d551e58148350de347e24eb3"
+      "sha256": "913044336690af236e816e139119737113c0289722e71b0fa4e9a5d216a85851"
     },
     {
       "path": "cybersecurity-portfolio-projects-for-beginners.html",
@@ -150,7 +150,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "1bbc75fba089fc8d9adb66b781213fc9b0fa9498040bfd51f816f11cb1a9cde2"
+      "sha256": "33b9f3e0088c1346b17340972d90f7159b1f4123d3b1e84682adfc6d69d98a5a"
     },
     {
       "path": "member-delivery/16c25e15fab750505bae8ed3a96d3a03b25d892ffdfe55e2/cybersecurity-study-command-center.7z",
